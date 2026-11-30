@@ -1,5 +1,85 @@
 const posts = [
 {
+slug: "how-to-bold-text-on-linkedin",
+title: `How to Bold Text on LinkedIn in 2026: A Native Button Is in Testing`,
+metaTitle: "How to Bold Text on LinkedIn: Native Button in Testing",
+date: "2026-11-30",
+image: "/how-to-bold-text-on-linkedin.jpg?v=20261130",
+excerpt: `How to bold text on LinkedIn: a native B button is in testing on some accounts. How to check yours, how to bold without it and what to keep plain.`,
+html: `<p>To bold text on LinkedIn today, most guides still give one method: paste Unicode look-alike letters from a third-party generator. That is starting to change for some accounts. On October 29, 2026, pettauer.net reported that a LinkedIn post by Thoman Gaiswinkler showed a "B" button in the post composer. On November 25, Radu Oncescu reported a Bold tool in the iOS composer. LinkedIn has not announced it and its <a href="https://www.linkedin.com/help/linkedin/answer/a528176">Help article on posting</a> lists no bold control, so treat it as a test. Articles already have real bold. The headline and About section have no reported bold control.</p>
+<p>Last checked: November 30, 2026.</p>
+<h2>Does LinkedIn have a bold button?</h2>
+<p>Some accounts do, as a test. A "B" button in the regular post composer has been reported on a few accounts since October 29, 2026 (first by pettauer.net) and on iOS since November 25. LinkedIn has made no announcement and its Help article "Post and share updates" lists no bold control. Ritchie Pettauer's <a href="https://pettauer.net/en/linkedin-gets-bold-what-the-new-button-changes/">write-up on pettauer.net</a> adds: "A date for access across all accounts and devices remains unconfirmed."</p>
+<h3>What has been reported so far</h3>
+<ul>
+<li>October 8, 2026: accessibility specialist Moritz Glantz <a href="https://moritzglantz.de/blog/posts/linkedin-bold-text/">reported</a> that bold pasted from Apple Mail or Google Docs kept real formatting in a LinkedIn post. The editor still had no bold button.</li>
+<li>October 29, 2026: Thoman Gaiswinkler presented bold text as a new feature in a playful <a href="https://www.linkedin.com/feed/update/urn:li:activity:7521488544297730048/">LinkedIn post</a>. <a href="https://pettauer.net/en/linkedin-gets-bold-what-the-new-button-changes/">Pettauer reported</a> the same day that he "shows a B button inside the post composer." Commenters asked whether the feature was for everyone or only some users (one was asking for a friend who had not gotten the bold "B" yet) and whether it was desktop only.</li>
+<li>November 25, 2026: Radu Oncescu <a href="https://www.threads.com/@oncescuradu/post/DgKVHRQjLfY">posted on Threads</a>: "LinkedIn has added new 'Bold' text formatting tool in the composer on iOS."</li>
+<li>November 26, 2026: the <a href="https://shareabletldr.substack.com/p/november-26-the-latest-social-media">Shareable TL;DR newsletter</a> repeated the iOS report.</li>
+</ul>
+<p>None of these reports mentions an italic or underline button.</p>
+<h2>How to check whether your composer has the bold button</h2>
+<p>LinkedIn's Help article lists composer controls such as emoji, media, events, celebrations, polls, documents and scheduling. None of them is a bold or formatting control, so a "B" stands out.</p>
+<ol>
+<li>On desktop, click Start a post and look over the composer's controls for a "B".</li>
+<li>In the mobile app, tap Post and check the composer the same way.</li>
+<li>Check both. The October reports did not name a device. The November sighting was on iOS. None of the reports checked for this article mentions Android.</li>
+</ol>
+<p>If the button is missing, LinkedIn documents no setting to turn it on, so check again in a few weeks.</p>
+<p>If you have it, set the bold while drafting. LinkedScore's rule is never to edit a post after publishing.</p>
+<h2>How to bold text on LinkedIn without the button</h2>
+<p>Two routes give bold text in a LinkedIn post without the native button.</p>
+<h3>Use a Unicode bold generator</h3>
+<p>The method the ranking guides give:</p>
+<ol>
+<li>Type the phrase into a "LinkedIn bold text generator" in your browser.</li>
+<li>Copy the converted text.</li>
+<li>Paste it into the post composer.</li>
+</ol>
+<p>What you paste is not formatting. As Pettauer puts it, the workaround replaces "ordinary letters with other Unicode characters that look bold or italic." They look bold to a sighted reader. To software, they are different characters.</p>
+<h3>Paste text that is already bold</h3>
+<p>Glantz's October 8 test found that bold copied from Apple Mail or Google Docs survives as real HTML, but that is one person's test. <a href="https://ecorpit.com/how-to-bold-text-in-linkedin-post/">eCorpIT's guide</a>, updated November 11, says the opposite: "pasted bold arrives as plain text." Paste it, look at the result in the composer and decide before you post.</p>
+<h2>What does Unicode bold cost you?</h2>
+<h3>Screen readers</h3>
+<p>"In a published NVDA demonstration, tollwerk found that much of the styled text was skipped," <a href="https://pettauer.net/en/linkedin-gets-bold-what-the-new-button-changes/">Pettauer writes</a>. He adds: "Results can differ by character, software and settings." A hook in look-alike letters may be skipped.</p>
+<h3>Search</h3>
+<p><a href="https://authoredup.com/blog/how-to-bold-text-in-linkedin-post">AuthoredUp's guide</a>, updated November 25, says "LinkedIn search treats Unicode bold letters as different characters from plain ones," while eCorpIT notes that LinkedIn does not document whether its search maps them back to plain letters.</p>
+<h3>Native bold has limits too</h3>
+<p>Pettauer notes that with native formatting "the underlying letters can stay ordinary letters." According to Pettauer, Gaiswinkler said in a reply that Windows Narrator read the native bold as normal text. Pettauer calls it "a reported test with one screen reader." His caution: "Visual bold does not guarantee that every screen reader announces emphasis."</p>
+<h2>Where can you bold text on LinkedIn?</h2>
+<table>
+<thead>
+<tr><th>Place</th><th>Native bold</th><th>Source</th></tr>
+</thead>
+<tbody>
+<tr><td>Regular feed posts</td><td>In testing on some accounts</td><td>pettauer.net and Oncescu; LinkedIn Help lists no control</td></tr>
+<tr><td>Articles</td><td>Yes, on desktop</td><td><a href="https://www.linkedin.com/help/linkedin/answer/a522427">LinkedIn Help</a>: "change the style, bold or italicize any text"; articles can't be written in the mobile app</td></tr>
+<tr><td>Newsletter editions</td><td>Yes</td><td><a href="https://www.linkedin.com/help/linkedin/answer/111414">LinkedIn Help</a>: editions are written in the article publishing tool</td></tr>
+<tr><td>Comments</td><td>None reported</td><td>No sighting so far</td></tr>
+<tr><td>Headline</td><td>None reported</td><td>No sighting so far</td></tr>
+<tr><td>About section</td><td>None reported</td><td>No sighting so far</td></tr>
+</tbody>
+</table>
+<h2>Should you bold your LinkedIn headline or About section?</h2>
+<p>No. The B button, where it exists, sits in the post composer. No report so far shows a bold control for the headline or the About section, so the only way to bold there is Unicode.</p>
+<p>The <a href="https://www.linkedscore.app/blog/linkedin-headline-formula">LinkedIn headline formula</a> puts the words your audience types in plain view. Write "fractional CFO" in look-alike letters and you are betting on search behavior LinkedIn has not documented.</p>
+<p>Some guides still recommend it. AuthoredUp says "You can use Unicode bold in your About section, headline and Experience descriptions," in the same guide that warns search treats those letters as different characters. LinkedScore's advice is simpler: keep every searchable word in plain letters, in the headline, the About section and every job title.</p>
+<p>How profiles actually get found is covered in <a href="https://www.linkedscore.app/blog/linkedin-keyword-affinity-score">the keyword affinity score debunk</a>. To see what your headline tells a stranger, try the free <a href="https://www.linkedscore.app/headline-analyzer">Headline Analyzer</a>.</p>
+<h2>How much bold should a LinkedIn post have?</h2>
+<p>One or two phrases, usually the point a reader should take away. Pettauer suggests the same ceiling and calls it "an editing choice, not a LinkedIn limit."</p>
+<p>A post bolded line by line is built to grab attention. The line between a reach tactic and its bait version is drawn in <a href="https://www.linkedscore.app/blog/creative-linkedin-tactics-that-kill-your-authority">creative LinkedIn tactics that kill your authority</a>.</p>
+<h2>Frequently asked questions</h2>
+<p><strong>Is LinkedIn's bold button available to everyone?</strong> No. A "B" button in the post composer has been reported on a few accounts since October 29, 2026 (a LinkedIn post written up by pettauer.net, then an iOS sighting on November 25). LinkedIn has not announced it. Its Help article on posting lists no bold control as of November 30, 2026. A pettauer.net write-up says a date for access across all accounts and devices remains unconfirmed.</p>
+<p><strong>How do you bold text on LinkedIn on an iPhone?</strong> Check the composer first. Radu Oncescu reported a Bold tool in the iOS composer on November 25, 2026, but as a test it may not be on every account. Without the button, use a Unicode bold generator in the phone's browser and paste the result into the composer.</p>
+<p><strong>Can you bold text in LinkedIn comments?</strong> No native bold control has been reported for comments. The sightings so far are in the post composer. Unicode look-alike letters are the only reported workaround. They carry the same screen reader and search costs as they do in posts.</p>
+<p><strong>Can you italicize or underline text in a LinkedIn post?</strong> Not natively. Only bold has been reported in the composer test, with no italic or underline button. LinkedIn articles and newsletter editions do support italic, per LinkedIn Help. Unicode italic letters exist for posts, but they carry the same accessibility costs as Unicode bold.</p>
+<p><strong>Is Unicode bold text bad for accessibility and search?</strong> It can be. In a tollwerk demo cited by pettauer.net, the NVDA screen reader skipped much of the styled text. Results vary by character, software and settings. LinkedIn has not documented how its search treats these characters, so keep words people search for in plain letters.</p>
+<p><strong>Does bold text increase reach on LinkedIn?</strong> No LinkedIn source checked for this article ties bold text to more or less distribution, so treat any claim that formatting lifts reach as unproven. If you test it on your own posts, note that <a href="https://www.linkedin.com/help/linkedin/answer/a701208">LinkedIn Help</a> says the impressions number in post analytics "is an estimate and may not be precise," as covered in <a href="https://www.linkedscore.app/blog/are-linkedin-impressions-accurate">LinkedScore's article on whether LinkedIn impressions are accurate</a>.</p>
+<h2>What bold cannot fix</h2>
+<p>Bold, native or not, helps a reader find the one line in a post that matters. It does nothing for a profile that does not say clearly what you do. To see what your profile says to a stranger, <a href="https://www.linkedscore.app/">LinkedScore</a> shows your score free.</p>
+<p><a href="https://calendly.com/aliazad1800/how-to-be-a-linkedin-star">Book a session</a></p>`
+},
+{
 slug: "linkedin-notes-on-connections",
 title: `LinkedIn Premium Notes Let You Save One Private Note per Connection`,
 metaTitle: "Add Notes to LinkedIn Connections: Private Connection Notes",
