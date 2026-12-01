@@ -118,7 +118,7 @@ const REQUIRED_PLAN_FIELDS = [
 // "incomplete". Before the gate, any top-level schema key that is absent at the top but present
 // inside a top-level object is moved back up. "score" and "headline" are never moved: they also
 // exist legitimately inside thought_leader, ssi_plan, profile_scores and networking.
-const HOISTABLE_PLAN_KEYS = ["archetype", "voice_fingerprint", "headline_rewrite", "about_rewrite", "experience_rewrite", "urgency", "profile_scores", "profile_fixes", "keyword_analysis", "content_strategy", "post_hooks", "content_calendar", "critical_rules", "growth_tactics", "closing_message", "thought_leader", "ssi_plan"];
+const HOISTABLE_PLAN_KEYS = ["archetype", "voice_fingerprint", "headline_rewrite", "about_rewrite", "experience_rewrite", "urgency", "profile_scores", "profile_fixes", "keyword_analysis", "content_strategy", "post_hooks", "content_calendar", "critical_rules", "growth_tactics", "networking", "closing_message", "thought_leader", "ssi_plan"];
 function presentValue(v) {
   if (v === undefined || v === null) return false;
   if (typeof v === "string") return v.trim() !== "";
@@ -400,7 +400,9 @@ export default async function handler(req, res) {
       }
       let repaired = false;
       if (!candidate) {
-        candidate = parseWithRepair(out);
+        // Repair the JSON span first, like the fast path: text or a code fence after the last
+        // brace otherwise breaks the repair of a complete plan.
+        candidate = (end !== -1 && parseWithRepair(out.slice(0, end + 1))) || parseWithRepair(out);
         repaired = !!candidate;
       }
       hoistNestedPlanFields(candidate);
