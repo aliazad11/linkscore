@@ -305,10 +305,10 @@ html: `<p>A LinkedIn account restriction appeal is a one-shot request. LinkedIn'
 {
 slug: "linkedin-digital-business-card",
 title: `LinkedIn Is Rolling Out Its Own Digital Business Card`,
-metaTitle: "LinkedIn Digital Business Card: What LinkedIn Has Confirmed",
+metaTitle: "LinkedIn Business Card and Apple Wallet",
 date: "2026-11-17",
 image: "/linkedin-digital-business-card.jpg?v=20261117",
-excerpt: `LinkedIn's Pressroom announced a digital business card on October 15, 2026. What is confirmed, what is not and how to share a QR code until it arrives.`,
+excerpt: `LinkedIn says its business card can go into a digital wallet and previews show an Apple Wallet button. The minimum app versions and the QR code fallback.`,
 html: `<p>Does LinkedIn have a digital business card? Yes. LinkedIn announced its own digital business card in a <a href="https://news.linkedin.com/2026/new-ways-to-build-meaningful-connections">Pressroom release</a> dated October 15, 2026. The release says members can "design and personalize your LinkedIn business card" and "add it to your digital wallet", then closes the item with "Rolling out globally over the coming months." So it may not appear in every account yet.</p>
 <p>As of October 20, 2026, the release names no wallet, but both previews of Catherine Fisher's own card in a <a href="https://www.linkedin.com/pulse/step-guide-building-professional-relationships-catherine-fisher-dfuwf">newsletter the release links</a> show an Apple Wallet button. Neither the release nor that newsletter mentions Google Wallet. The release also gives no in-app steps and attaches no Premium condition to the card. LinkedIn's own <a href="https://members.linkedin.com/business-card">business card page</a>, checked on November 23, 2026, says the card is "Only Available for Mobile" and "Available in English on the latest LinkedIn app", with iOS 9.1.588 and Android 4.1.1271 as the minimum app versions. Until the card arrives, the profile QR code in the LinkedIn app is a fallback.</p>
 <h2>Does LinkedIn have a digital business card?</h2>
@@ -545,10 +545,10 @@ html: `<p>A consultant in Berlin who goes looking for LinkedIn Advice Sessions h
 {
 slug: "linkedin-follow-visibility-setting",
 title: `LinkedIn Follow Visibility Does Not Make Your Following Anonymous`,
-metaTitle: "What Is Follow Visibility on LinkedIn? Less Than It Seems",
+metaTitle: "LinkedIn Follow Visibility Skips Company Pages",
 date: "2026-11-11",
 image: "/linkedin-follow-visibility-setting.jpg?v=20261111",
-excerpt: `Follow visibility controls who sees the members you follow on your profile. Those members always see that you follow them. Company Pages are not covered.`,
+excerpt: `Follow visibility can hide the members you follow from profile visitors. It does not cover company Pages, whose admins see your employer and follow date.`,
 html: `<p>Set Follow visibility to "Only visible to me" and LinkedIn stops showing your follow list to people who browse your profile. That is a real change. It is also a much smaller one than the label implies. The person you followed still sees it. Every company Page you follow is untouched. LinkedIn documents both limits on its own help page.</p>
 <p>For an executive following a competitor, a consultant following a client's likely acquirer or a candidate following a target employer, that gap is the entire question.</p>
 <h2>What LinkedIn follow visibility actually does</h2>
@@ -866,10 +866,10 @@ html: `<p>LinkedIn's Sponsored Content viewability help page carries one dated s
 {
 slug: "linkedin-page-pin-post-removed",
 title: `You Can No Longer Pin a Post on Your LinkedIn Company Page`,
-metaTitle: "Can You Pin a Post on a LinkedIn Company Page? No",
+metaTitle: "How to Pin a Post on a LinkedIn Company Page",
 date: "2026-10-12",
 image: "/linkedin-page-pin-post-removed.jpg?v=20261012",
-excerpt: `Pin to top missing from your Page admin view? LinkedIn removed pinning, but its help center still prints the old steps. Feature up to six posts instead.`,
+excerpt: `LinkedIn still publishes the Pin to top steps, but the option is gone from the admin view. What replaced pinning and the three post types it can't hold.`,
 html: `<p>Search for how to pin a post on a LinkedIn company page and the results hand you a click path. Page posts. The Posts tab. The More icon. Pin to top. LinkedIn's own help center still publishes that procedure in full.</p>
 <p>Open your admin view and follow it. The menu item is not there.</p>
 <h2>How to pin a post on a LinkedIn company page</h2>
